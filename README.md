@@ -4,8 +4,7 @@ PAM-II
 #Carlos
 
               comandos do terminal
-=======
-               comandos do terminal
+
 npx create-expo-app nome_do_app --template blank
 
 cd nome_do_app
@@ -25,7 +24,6 @@ npm install @react-navigation/native-stack
                 links
 https://reactnative.dev/docs/style
 
-=======
 https://reactnative.dev/docs/style
 
 npx expo install @react-navigation/native
