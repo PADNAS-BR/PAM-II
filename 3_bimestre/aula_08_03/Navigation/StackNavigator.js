@@ -24,4 +24,4 @@ export default function NativeStackNavigator() {
             </Stack.Navigator>
         </NavigationContainer>
     );
-}
+};
